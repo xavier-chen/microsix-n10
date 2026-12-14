@@ -4,11 +4,13 @@
 
 **Six-axis desktop robot arm** · Ø67.6 mm base · 12 V N10 gearmotors · Four-wire CAN · 0.4 mm FDM nozzle
 
+**[▶ Watch the 30-second film][film]** · 1080p · English narration and optional English subtitles · [Download MP4](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
+
+[![Watch the MicroSix N10 six-axis desktop arm in motion](preview/MicroSix-N10-Poster.png)][film]
+
+[film]: https://cdn.jsdelivr.net/gh/xavier-chen/microsix-n10@a6d410a414f0b7261b85dd17c0e9221b031cf1fb/preview/MicroSix-N10-EN.mp4
+
 [Download printable STEP files](hardware/MicroSix-N10-Print-Parts.zip?raw=1) · [Assembly manual](docs/全打印版安装手册.pdf) · [Bill of materials](hardware/器件与打印件清单.csv) · [Wiring guide](docs/四线总线接线图.pdf) · [Developer guide](docs/development.md)
-
-![MicroSix N10 reaches out, rolls its wrist and returns home. The panel tracks each joint angle relative to its home position.](preview/microsix-n10.gif)
-
-*CAD motion study. The panel shows the six joint angles in degrees. Each tick marks the joint’s zero position. [View the still image](preview/Assembly.png).*
 
 MicroSix N10 fits a motor, a controller and a position sensor into each joint. A hollow-shaft potentiometer reads the output shaft directly. One four-core cable carries power and CAN between joints. The flexible spans run outside the housings, leaving the motor and feedback leads inside each joint.
 
@@ -40,6 +42,10 @@ The arm uses **67 printed parts across 24 designs**. Print 53 pieces in PETG and
 4. **Assemble from base to tip.** For P10 and P11, insert the S05 center screw into each G05 flange before tightening the four surrounding screws. Set the cable lengths one span at a time. Leave the trim covers off until the unloaded travel checks are complete.
 
 ## Geometry and joint limits
+
+![MicroSix N10 reaches out, rolls its wrist and returns home. The panel tracks each joint angle relative to its home position.](preview/microsix-n10.gif)
+
+*CAD motion study. The panel shows the six joint angles in degrees. Each tick marks the joint’s zero position. [View the still image](preview/Assembly.png).*
 
 In the home pose, the arm measures approximately **205.4 × 78.5 × 174.3 mm** including the incoming cable stub. The shoulder and elbow axes are **56 mm** apart. Angles are relative to home. Ratios cover the printed gears only. Set working limits on the physical arm after checking sensor travel and cable slack.
 

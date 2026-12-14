@@ -4,11 +4,13 @@
 
 **六轴桌面机械臂**　·　Ø67.6 mm 底座　·　12 V N10　·　四线 CAN　·　0.4 mm 喷嘴 FDM
 
+**[▶ 观看 30 秒宣传片][film]**　·　1080p　·　英文旁白，可选英文字幕　·　[下载 MP4 原片](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
+
+[![观看 MicroSix N10 六轴桌面机械臂宣传片](preview/MicroSix-N10-Poster.png)][film]
+
+[film]: https://cdn.jsdelivr.net/gh/xavier-chen/microsix-n10@a6d410a414f0b7261b85dd17c0e9221b031cf1fb/preview/MicroSix-N10-EN.mp4
+
 [下载打印件 STEP](hardware/MicroSix-N10-Print-Parts.zip?raw=1)　·　[装配手册](docs/全打印版安装手册.pdf)　·　[器件清单](hardware/器件与打印件清单.csv)　·　[接线图](docs/四线总线接线图.pdf)　·　[开发指南](docs/development.md)
-
-![MicroSix N10 从展示位伸展、转腕、回位，左侧同步显示六个关节相对零位的角度](preview/microsix-n10.gif)
-
-*动图由装配模型生成。左侧读数是各轴的模型角度，短竖线表示零位。可另看[静态总装图](preview/Assembly.png)。*
 
 MicroSix N10 把驱动和反馈装进每个关节。每轴使用一台 12 V N10 减速电机、一块 ServoCAN20 R19 和一只直接读取输出轴角度的中空电位器。六个关节通过一条四芯线串接，活动线段留在壳外，电机线和反馈线收在各自的板仓内。
 
@@ -38,6 +40,10 @@ MicroSix N10 把驱动和反馈装进每个关节。每轴使用一台 12 V N10 
 4. **最后合装。** 预装 P10 和 P11 时，先将各自的 S05 中心螺钉放入 G05 法兰，再锁四周的螺钉。按手册第 6–7 页从底座向末端合装，逐段调好线长。完成空载行程检查后再贴装饰盖，保留调试期间的螺钉通道。
 
 ## 尺寸与关节
+
+![MicroSix N10 从展示位伸展、转腕、回位，左侧同步显示六个关节相对零位的角度](preview/microsix-n10.gif)
+
+*动图由装配模型生成。左侧读数是各轴的模型角度，短竖线表示零位。可另看[静态总装图](preview/Assembly.png)。*
 
 展示姿态含入口引线的外形约 **205.4 × 78.5 × 174.3 mm**，肩轴与肘轴中心距 **56 mm**。表中角度均相对展示零位，减速比只计算打印齿轮副。实际可用行程应结合电位器有效区间和线束余量逐轴标定。
 
