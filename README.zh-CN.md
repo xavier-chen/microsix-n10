@@ -4,11 +4,9 @@
 
 **六轴桌面机械臂**　·　Ø67.6 mm 底座　·　12 V N10　·　四线 CAN　·　0.4 mm 喷嘴 FDM
 
-**[▶ 观看 30 秒宣传片][film]**　·　1080p　·　英文旁白，可选英文字幕　·　[下载 MP4 原片](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
+https://github.com/user-attachments/assets/6c1b2ab7-1345-4796-a380-4f0896bdbd4e
 
-[![观看 MicroSix N10 六轴桌面机械臂宣传片](preview/MicroSix-N10-Poster.png)][film]
-
-[film]: https://cdn.jsdelivr.net/gh/xavier-chen/microsix-n10@a6d410a414f0b7261b85dd17c0e9221b031cf1fb/preview/MicroSix-N10-EN.mp4
+**30 秒 · 1080p**　·　点击扬声器图标收听英文旁白　·　[下载带英文字幕的 MP4 原片](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
 
 [下载打印件 STEP](hardware/MicroSix-N10-Print-Parts.zip?raw=1)　·　[装配手册](docs/全打印版安装手册.pdf)　·　[器件清单](hardware/器件与打印件清单.csv)　·　[接线图](docs/四线总线接线图.pdf)　·　[开发指南](docs/development.md)
 

@@ -4,11 +4,9 @@
 
 **Six-axis desktop robot arm** · Ø67.6 mm base · 12 V N10 gearmotors · Four-wire CAN · 0.4 mm FDM nozzle
 
-**[▶ Watch the 30-second film][film]** · 1080p · English narration and optional English subtitles · [Download MP4](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
+https://github.com/user-attachments/assets/6c1b2ab7-1345-4796-a380-4f0896bdbd4e
 
-[![Watch the MicroSix N10 six-axis desktop arm in motion](preview/MicroSix-N10-Poster.png)][film]
-
-[film]: https://cdn.jsdelivr.net/gh/xavier-chen/microsix-n10@a6d410a414f0b7261b85dd17c0e9221b031cf1fb/preview/MicroSix-N10-EN.mp4
+**30 s · 1080p** · Unmute for English narration · [Download the original MP4 with English subtitles](https://github.com/xavier-chen/microsix-n10/raw/refs/heads/main/preview/MicroSix-N10-EN.mp4?download=1)
 
 [Download printable STEP files](hardware/MicroSix-N10-Print-Parts.zip?raw=1) · [Assembly manual](docs/全打印版安装手册.pdf) · [Bill of materials](hardware/器件与打印件清单.csv) · [Wiring guide](docs/四线总线接线图.pdf) · [Developer guide](docs/development.md)
 
