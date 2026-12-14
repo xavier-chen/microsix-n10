@@ -1,0 +1,23 @@
+{
+  "Display": {
+    "counts": {
+      "motor_solder_contact": 12
+    },
+    "collisions": [],
+    "unmeasured": []
+  },
+  "Reach": {
+    "counts": {
+      "motor_solder_contact": 12
+    },
+    "collisions": [],
+    "unmeasured": []
+  },
+  "Inspect": {
+    "counts": {
+      "motor_solder_contact": 12
+    },
+    "collisions": [],
+    "unmeasured": []
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "F01": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 1
+    }
+  },
+  "F02": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "G01": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.emboss_height": 1
+    }
+  },
+  "G02": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.emboss_height": 1
+    }
+  },
+  "G03": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "G04": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "G05": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "G06": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "P01": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 4,
+      "printing.bridge_length": 2,
+      "printing.gap": 4
+    }
+  },
+  "P02": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 5,
+      "printing.bridge_length": 2,
+      "printing.gap": 4,
+      "printing.knife_edge": 4
+    }
+  },
+  "P03": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 4,
+      "printing.bridge_length": 2,
+      "printing.gap": 4,
+      "printing.knife_edge": 4
+    }
+  },
+  "P04": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 5,
+      "printing.bridge_length": 2,
+      "printing.gap": 4
+    }
+  },
+  "P05": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 4,
+      "printing.bridge_length": 2,
+      "printing.gap": 4
+    }
+  },
+  "P06": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 1
+    }
+  },
+  "P07": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "P08": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "P09": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 9,
+      "printing.gap": 3
+    }
+  },
+  "P10": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 2
+    }
+  },
+  "P11": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "P12": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 3
+    }
+  },
+  "P13": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 2
+    }
+  },
+  "P14": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {
+      "printing.overhang_angle": 2
+    }
+  },
+  "P15": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "P16": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  },
+  "T00": {
+    "status": "ok",
+    "errors": [],
+    "warnings": {}
+  }
+}

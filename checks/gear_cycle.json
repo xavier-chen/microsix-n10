@@ -1,0 +1,54 @@
+[
+  {
+    "teeth": [
+      8,
+      16
+    ],
+    "tip_chord_mm": [
+      1.172,
+      1.164
+    ],
+    "center_mm": 12.04,
+    "helix_deg": 24,
+    "face_width_mm": 3.26,
+    "transverse_contact": 0.7187,
+    "overlap_contact": 0.462,
+    "total_contact": 1.1807,
+    "profile_samples": 361,
+    "minimum_unloaded_profile_gap_mm": 0.07002,
+    "max_planar_overlap_mm2": 0,
+    "four_exact_overlaps_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "intentionally_misindexed_overlap_mm3": 3.566368530199187
+  },
+  {
+    "teeth": [
+      6,
+      18
+    ],
+    "tip_chord_mm": [
+      1.118,
+      1.117
+    ],
+    "center_mm": 12.04,
+    "helix_deg": 24,
+    "face_width_mm": 3.26,
+    "transverse_contact": 0.7263,
+    "overlap_contact": 0.462,
+    "total_contact": 1.1883,
+    "profile_samples": 361,
+    "minimum_unloaded_profile_gap_mm": 0.06997,
+    "max_planar_overlap_mm2": 0,
+    "four_exact_overlaps_mm3": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "intentionally_misindexed_overlap_mm3": 3.557758894776182
+  }
+]

@@ -1,0 +1,77 @@
+﻿轴／线段,导线,起点,终点,装配说明
+D1,VIN,主站 12V+,D1仓内VIN贯通点,四芯干线
+D1,VIN,D1仓内VIN贯通点,D1.J6-1,短支线，分接点单独绝缘
+D1,GND,主站 0V,D1仓内GND贯通点,四芯干线
+D1,GND,D1仓内GND贯通点,D1.J6-2,短支线，分接点单独绝缘
+D1,CANL,主站 CAN_L,D1仓内CANL贯通点,四芯干线
+D1,CANL,D1仓内CANL贯通点,D1.J6-3,短支线，分接点单独绝缘
+D1,CANH,主站 CAN_H,D1仓内CANH贯通点,四芯干线
+D1,CANH,D1仓内CANH贯通点,D1.J6-4,短支线，分接点单独绝缘
+D1,MOTOR_B,D1.J7-1,D1 N10-B,关节内部
+D1,MOTOR_A,D1.J7-2,D1 N10-A,关节内部
+D1,3V3,D1.J7-3,D1 TOPVR 电阻轨端 1,关节内部
+D1,FB,D1.J7-4,D1 TOPVR 滑臂 2,关节内部
+D1,GND,D1.J7-5,D1 TOPVR 电阻轨端 3,关节内部
+D2,VIN,D1仓内VIN贯通点,D2仓内VIN贯通点,四芯干线
+D2,VIN,D2仓内VIN贯通点,D2.J6-1,短支线，分接点单独绝缘
+D2,GND,D1仓内GND贯通点,D2仓内GND贯通点,四芯干线
+D2,GND,D2仓内GND贯通点,D2.J6-2,短支线，分接点单独绝缘
+D2,CANL,D1仓内CANL贯通点,D2仓内CANL贯通点,四芯干线
+D2,CANL,D2仓内CANL贯通点,D2.J6-3,短支线，分接点单独绝缘
+D2,CANH,D1仓内CANH贯通点,D2仓内CANH贯通点,四芯干线
+D2,CANH,D2仓内CANH贯通点,D2.J6-4,短支线，分接点单独绝缘
+D2,MOTOR_B,D2.J7-1,D2 N10-B,关节内部
+D2,MOTOR_A,D2.J7-2,D2 N10-A,关节内部
+D2,3V3,D2.J7-3,D2 TOPVR 电阻轨端 1,关节内部
+D2,FB,D2.J7-4,D2 TOPVR 滑臂 2,关节内部
+D2,GND,D2.J7-5,D2 TOPVR 电阻轨端 3,关节内部
+D3,VIN,D2仓内VIN贯通点,D3仓内VIN贯通点,四芯干线
+D3,VIN,D3仓内VIN贯通点,D3.J6-1,短支线，分接点单独绝缘
+D3,GND,D2仓内GND贯通点,D3仓内GND贯通点,四芯干线
+D3,GND,D3仓内GND贯通点,D3.J6-2,短支线，分接点单独绝缘
+D3,CANL,D2仓内CANL贯通点,D3仓内CANL贯通点,四芯干线
+D3,CANL,D3仓内CANL贯通点,D3.J6-3,短支线，分接点单独绝缘
+D3,CANH,D2仓内CANH贯通点,D3仓内CANH贯通点,四芯干线
+D3,CANH,D3仓内CANH贯通点,D3.J6-4,短支线，分接点单独绝缘
+D3,MOTOR_B,D3.J7-1,D3 N10-B,关节内部
+D3,MOTOR_A,D3.J7-2,D3 N10-A,关节内部
+D3,3V3,D3.J7-3,D3 TOPVR 电阻轨端 1,关节内部
+D3,FB,D3.J7-4,D3 TOPVR 滑臂 2,关节内部
+D3,GND,D3.J7-5,D3 TOPVR 电阻轨端 3,关节内部
+D4,VIN,D3仓内VIN贯通点,D4仓内VIN贯通点,四芯干线
+D4,VIN,D4仓内VIN贯通点,D4.J6-1,短支线，分接点单独绝缘
+D4,GND,D3仓内GND贯通点,D4仓内GND贯通点,四芯干线
+D4,GND,D4仓内GND贯通点,D4.J6-2,短支线，分接点单独绝缘
+D4,CANL,D3仓内CANL贯通点,D4仓内CANL贯通点,四芯干线
+D4,CANL,D4仓内CANL贯通点,D4.J6-3,短支线，分接点单独绝缘
+D4,CANH,D3仓内CANH贯通点,D4仓内CANH贯通点,四芯干线
+D4,CANH,D4仓内CANH贯通点,D4.J6-4,短支线，分接点单独绝缘
+D4,MOTOR_B,D4.J7-1,D4 N10-B,关节内部
+D4,MOTOR_A,D4.J7-2,D4 N10-A,关节内部
+D4,3V3,D4.J7-3,D4 TOPVR 电阻轨端 1,关节内部
+D4,FB,D4.J7-4,D4 TOPVR 滑臂 2,关节内部
+D4,GND,D4.J7-5,D4 TOPVR 电阻轨端 3,关节内部
+D5,VIN,D4仓内VIN贯通点,D5仓内VIN贯通点,四芯干线
+D5,VIN,D5仓内VIN贯通点,D5.J6-1,短支线，分接点单独绝缘
+D5,GND,D4仓内GND贯通点,D5仓内GND贯通点,四芯干线
+D5,GND,D5仓内GND贯通点,D5.J6-2,短支线，分接点单独绝缘
+D5,CANL,D4仓内CANL贯通点,D5仓内CANL贯通点,四芯干线
+D5,CANL,D5仓内CANL贯通点,D5.J6-3,短支线，分接点单独绝缘
+D5,CANH,D4仓内CANH贯通点,D5仓内CANH贯通点,四芯干线
+D5,CANH,D5仓内CANH贯通点,D5.J6-4,短支线，分接点单独绝缘
+D5,MOTOR_B,D5.J7-1,D5 N10-B,关节内部
+D5,MOTOR_A,D5.J7-2,D5 N10-A,关节内部
+D5,3V3,D5.J7-3,D5 TOPVR 电阻轨端 1,关节内部
+D5,FB,D5.J7-4,D5 TOPVR 滑臂 2,关节内部
+D5,GND,D5.J7-5,D5 TOPVR 电阻轨端 3,关节内部
+D6,VIN,D5仓内VIN贯通点,D6.J6-1,四芯干线
+D6,GND,D5仓内GND贯通点,D6.J6-2,四芯干线
+D6,CANL,D5仓内CANL贯通点,D6.J6-3,四芯干线
+D6,CANH,D5仓内CANH贯通点,D6.J6-4,四芯干线
+D6,MOTOR_B,D6.J7-1,D6 N10-B,关节内部
+D6,MOTOR_A,D6.J7-2,D6 N10-A,关节内部
+D6,3V3,D6.J7-3,D6 TOPVR 电阻轨端 1,关节内部
+D6,FB,D6.J7-4,D6 TOPVR 滑臂 2,关节内部
+D6,GND,D6.J7-5,D6 TOPVR 电阻轨端 3,关节内部
+主站端,120 Ω,CANH,CANL,主站若已内置终端则启用该终端
+D6,R12 / 120 Ω,CANH,CANL,0402；D1–D5 的 R12 留空

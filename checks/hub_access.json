@@ -1,0 +1,12 @@
+{
+  "1": {
+    "retraction_mm": 5.5,
+    "step_mm": 0.5,
+    "overlaps": []
+  },
+  "4": {
+    "retraction_mm": 5.5,
+    "step_mm": 0.5,
+    "overlaps": []
+  }
+}

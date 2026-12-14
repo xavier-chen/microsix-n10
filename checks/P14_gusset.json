@@ -1,0 +1,24 @@
+{
+  "reference": "Wrist_and_tool_drive/Swept_elbow_adapter",
+  "solid_count": 1,
+  "volume_mm3": 3740.075,
+  "previous_volume_mm3": 3636.085,
+  "volume_added_mm3": 103.99,
+  "continuous_width_mm": 7.7,
+  "root_radius_mm": 1.2,
+  "probe_width_mm": 7.68,
+  "unfilled_probe_volumes_mm3": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "min_gusset_to_driver_mm": 7.654,
+  "driver_diameter_mm": 3.2,
+  "driver_depth_from_outer_faces_mm": 22,
+  "size_mm": [
+    35.1,
+    18.2,
+    34.7
+  ]
+}

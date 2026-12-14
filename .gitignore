@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+preview/manual_source.html
+*.blend[0-9]*
+*.gcode
+*.bgcode
+*.3mf
+*.stl
+build/
+preview/wiring_source.html
+# Controller design and manufacturing files stay outside this repository.
+*ServoCAN20*.step
+*ServoCAN20*.stp
+*R19*schematic*.pdf
+*Rear_Wiring.png
+*.kicad_pcb
+*.kicad_sch
+*.kicad_pro
+*.gbr
+*.drl
+*.PcbDoc
+*.SchDoc

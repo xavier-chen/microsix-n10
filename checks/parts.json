@@ -1,0 +1,377 @@
+[
+  {
+    "code": "T00",
+    "title": "轴承与螺母试配片",
+    "axes": "校准",
+    "qty": 1,
+    "material": "PETG",
+    "file": "T00.step",
+    "support": "无",
+    "note": "从切角端数，近排7.90/8.00/8.10/8.20；远排9.90/10.00/10.10/10.20 mm",
+    "size": [
+      55.0,
+      28.0,
+      4.35
+    ]
+  },
+  {
+    "code": "P01",
+    "title": "双口通用壳",
+    "axes": "J1/J4",
+    "qty": 2,
+    "material": "PETG",
+    "file": "P01.step",
+    "support": "齿轮开口内及悬空孔顶，打印后从两端清理",
+    "note": "齿轮开口朝床；后侧板仓朝上",
+    "size": [
+      32.0,
+      26.92,
+      47.15
+    ]
+  },
+  {
+    "code": "P02",
+    "title": "肩壳",
+    "axes": "J2",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P02.step",
+    "support": "齿轮开口内及悬空孔顶，打印后从两端清理",
+    "note": "齿轮开口朝床；后侧板仓朝上",
+    "size": [
+      32.0,
+      26.92,
+      47.15
+    ]
+  },
+  {
+    "code": "P03",
+    "title": "肘壳",
+    "axes": "J3",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P03.step",
+    "support": "齿轮开口内及悬空孔顶，打印后从两端清理",
+    "note": "齿轮开口朝床；后侧板仓朝上",
+    "size": [
+      32.0,
+      26.92,
+      47.15
+    ]
+  },
+  {
+    "code": "P04",
+    "title": "腕俯仰壳",
+    "axes": "J5",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P04.step",
+    "support": "齿轮开口内及悬空孔顶，打印后从两端清理",
+    "note": "齿轮开口朝床；后侧板仓朝上",
+    "size": [
+      32.0,
+      26.92,
+      47.15
+    ]
+  },
+  {
+    "code": "P05",
+    "title": "单口末端壳",
+    "axes": "J6",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P05.step",
+    "support": "齿轮开口内及悬空孔顶，打印后从两端清理",
+    "note": "齿轮开口朝床；后侧板仓朝上",
+    "size": [
+      32.0,
+      26.92,
+      47.15
+    ]
+  },
+  {
+    "code": "P06",
+    "title": "前轴承盖",
+    "axes": "J1–J6",
+    "qty": 6,
+    "material": "PETG",
+    "file": "P06.step",
+    "support": "按预览局部",
+    "note": "齿轮侧大平面朝床",
+    "size": [
+      30.17,
+      20.12,
+      3.98
+    ]
+  },
+  {
+    "code": "P07",
+    "title": "控制板承力后盖",
+    "axes": "J1–J6",
+    "qty": 6,
+    "material": "PETG",
+    "file": "P07.step",
+    "support": "无",
+    "note": "外侧大面朝床，板柱朝上",
+    "size": [
+      31.72,
+      27.31,
+      7.7
+    ]
+  },
+  {
+    "code": "P08",
+    "title": "底盘",
+    "axes": "底座",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P08.step",
+    "support": "无",
+    "note": "安装底面朝床",
+    "size": [
+      67.5,
+      67.5,
+      2.0
+    ]
+  },
+  {
+    "code": "P09",
+    "title": "底座罩",
+    "axes": "底座",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P09.step",
+    "support": "后出线口顶部，清理后穿线",
+    "note": "大端朝床",
+    "size": [
+      67.6,
+      67.6,
+      51.35
+    ]
+  },
+  {
+    "code": "P10",
+    "title": "底座转台",
+    "axes": "J1→J2",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P10.step",
+    "support": "转台盘下方及鞍座悬空边",
+    "note": "横向电机的安装面朝床",
+    "size": [
+      45.2,
+      45.2,
+      11.12
+    ]
+  },
+  {
+    "code": "P11",
+    "title": "腕部十字座",
+    "axes": "J4→J5",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P11.step",
+    "support": "按预览局部",
+    "note": "横向电机的安装面朝床",
+    "size": [
+      27.7,
+      18.5,
+      3.2
+    ]
+  },
+  {
+    "code": "P12",
+    "title": "收腰上臂",
+    "axes": "J2→J3",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P12.step",
+    "support": "背面窄槽可桥接，按预览决定",
+    "note": "贴法兰面朝床，螺钉沉孔朝上",
+    "size": [
+      76.55,
+      21.3,
+      4.8
+    ]
+  },
+  {
+    "code": "P13",
+    "title": "肘回转支架",
+    "axes": "J3→J4",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P13.step",
+    "support": "弯折脚、沉孔边局部；从开口侧清理",
+    "note": "外侧大平面朝床，折脚朝上",
+    "size": [
+      35.1,
+      18.2,
+      44.95
+    ]
+  },
+  {
+    "code": "P14",
+    "title": "腕回转支架",
+    "axes": "J5→J6",
+    "qty": 1,
+    "material": "PETG",
+    "file": "P14.step",
+    "support": "弯折脚、沉孔边局部；从开口侧清理",
+    "note": "外侧大平面朝床，折脚朝上",
+    "size": [
+      35.1,
+      18.2,
+      34.7
+    ]
+  },
+  {
+    "code": "P15",
+    "title": "一体关节装饰盖",
+    "axes": "外侧关节面",
+    "qty": 4,
+    "material": "PETG",
+    "file": "P15.step",
+    "support": "无",
+    "note": "平面朝床，指针槽朝上",
+    "size": [
+      16.64,
+      16.64,
+      1.32
+    ]
+  },
+  {
+    "code": "F01",
+    "title": "护线圈",
+    "axes": "D1–D5各2/D6仅1",
+    "qty": 11,
+    "material": "TPU 95A",
+    "file": "F01.step",
+    "support": "无",
+    "note": "大法兰朝床；穿线再焊",
+    "size": [
+      6.2,
+      6.2,
+      3.37
+    ]
+  },
+  {
+    "code": "F02",
+    "title": "底座软塞",
+    "axes": "底座",
+    "qty": 3,
+    "material": "TPU 95A",
+    "file": "F02.step",
+    "support": "无",
+    "note": "平底朝床",
+    "size": [
+      5.96,
+      5.96,
+      1.2
+    ]
+  },
+  {
+    "code": "G01",
+    "title": "16 齿输出轮轴",
+    "axes": "J1/J4/J5/J6",
+    "qty": 4,
+    "material": "PETG",
+    "file": "G01.step",
+    "support": "清理孔口及凹槽",
+    "note": "齿面朝床，轴或轮毂朝上",
+    "size": [
+      16.95,
+      16.95,
+      14.43
+    ]
+  },
+  {
+    "code": "G02",
+    "title": "18 齿输出轮轴",
+    "axes": "J2/J3",
+    "qty": 2,
+    "material": "PETG",
+    "file": "G02.step",
+    "support": "清理孔口及凹槽",
+    "note": "齿面朝床，轴或轮毂朝上",
+    "size": [
+      18.75,
+      18.75,
+      14.43
+    ]
+  },
+  {
+    "code": "G03",
+    "title": "8 齿输入轮 · m1",
+    "axes": "配 G01",
+    "qty": 4,
+    "material": "PETG",
+    "file": "G03.step",
+    "support": "清理孔口及凹槽",
+    "note": "齿面朝床，轴或轮毂朝上",
+    "size": [
+      8.95,
+      8.95,
+      5.74
+    ]
+  },
+  {
+    "code": "G04",
+    "title": "6 齿输入轮 · m1",
+    "axes": "配 G02",
+    "qty": 2,
+    "material": "PETG",
+    "file": "G04.step",
+    "support": "清理孔口及凹槽",
+    "note": "齿面朝床，轴或轮毂朝上",
+    "size": [
+      7.3,
+      7.3,
+      5.74
+    ]
+  },
+  {
+    "code": "G05",
+    "title": "双扁驱动法兰",
+    "axes": "J1–J5",
+    "qty": 5,
+    "material": "PETG",
+    "file": "G05.step",
+    "support": "清理孔口及凹槽",
+    "note": "端面朝床，嵌螺母的槽朝上",
+    "size": [
+      18.5,
+      18.5,
+      8.87
+    ]
+  },
+  {
+    "code": "G06",
+    "title": "工具端双扁法兰",
+    "axes": "J6",
+    "qty": 1,
+    "material": "PETG",
+    "file": "G06.step",
+    "support": "清理孔口及凹槽",
+    "note": "端面朝床，嵌螺母的槽朝上",
+    "size": [
+      19.6,
+      19.6,
+      12.67
+    ]
+  },
+  {
+    "code": "P16",
+    "title": "开槽式电位器托架",
+    "axes": "J1–J6",
+    "qty": 6,
+    "material": "PETG",
+    "file": "P16.step",
+    "support": "清理孔口及凹槽",
+    "note": "平底朝床，传感器定位面朝上",
+    "size": [
+      15.67,
+      17.38,
+      1.28
+    ]
+  }
+]
